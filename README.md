@@ -83,6 +83,7 @@ Various resources for kanji. **If you're wondering whether you should do isolate
 - Search tools
   - [Kanji Punt Gun](https://kuuuube.github.io/kanji-puntgun/) - Pretty complete kanji search tool based on both components and radicals.
   - [wareya](http://kanji.wareya.moe/) - Another search tool based on kanji composition.
+  - [GoMe Kanji Atlas](https://gomenihongo.com/en/dictionary/kanji-map/) - Interactive visual map exploring 2,300+ kanji grouped by 214 Kangxi radicals and component decomposition; free in the browser with no sign-in required.
 
 - Miscellaneous
   - [Kuuube Kanji Grid](https://ankiweb.net/shared/info/1610304449) - A very useful add-on that lets you see how many kanji you've learned in Anki.
